@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Civic Resources & SDG 11 Guide — CivicFix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="main-navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <path d="m9 10 2 2 4-4"/>
+          </svg>
+        </span>
+        CivicFix
+        <span class="brand-tag">SDG 11</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/dashboard" class="nav-link">Dashboard</a>
+        <a href="/submit" class="nav-link">Report Issue</a>
+        <a href="/resources" class="nav-link active">Civic Resources</a>
+      </nav>
+      <div class="nav-actions" id="nav-actions"></div>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <div class="container page-header-inner">
+        <div>
+          <h1>Civic Helplines &amp; Sustainability Guide</h1>
+          <p>Select any complaint category to view municipal contacts, reporting best practices, and SDG 11 tips.</p>
+        </div>
+        <a href="/submit" class="btn btn-primary btn-sm">Report an Issue</a>
+      </div>
+    </div>
+
+    <section class="section" style="padding-top: 32px;">
+      <div class="container">
+        <div class="category-tabs" id="resource-tabs" role="tablist" aria-label="Complaint categories"></div>
+
+        <div class="card resource-box" id="resource-detail">
+          <p class="form-hint">Loading civic resources...</p>
+        </div>
+
+        <div class="section-header" style="margin-top:48px;margin-bottom:20px;">
+          <div>
+            <div class="section-eyebrow">UN SDG 11 Targets</div>
+            <h2 class="section-title">How everyday reporting advances Sustainable Cities</h2>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-icon amber">11.2</div>
+            <h3>Safe Mobility &amp; Transit</h3>
+            <p>Fixing potholes, waterlogged streets, and faded zebra crossings keeps public transit and walking routes accessible for everyone.</p>
+          </div>
+          <div class="card">
+            <div class="step-icon">11.6</div>
+            <h3>Waste &amp; Air Quality</h3>
+            <p>Rapid solid-waste pickup and dust/noise enforcement directly cut urban pollution and safeguard community health.</p>
+          </div>
+          <div class="card">
+            <div class="step-icon sky">11.7</div>
+            <h3>Inclusive Public Spaces</h3>
+            <p>Working streetlights, clean drainage, and safe parks make neighborhoods welcoming after dark for families, students, and seniors.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>CivicFix</strong> · Lenovo LEAP Capstone Project · UN SDG 11</div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/submit">Report Issue</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/resources.js"></script>
+</body>
+</html>
+

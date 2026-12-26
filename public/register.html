@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account — CivicFix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="navbar" id="main-navbar">
+    <div class="container navbar-inner">
+      <a href="/" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+            <path d="m9 10 2 2 4-4"/>
+          </svg>
+        </span>
+        CivicFix
+        <span class="brand-tag">SDG 11</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/dashboard" class="nav-link">Dashboard</a>
+        <a href="/submit" class="nav-link">Report Issue</a>
+        <a href="/resources" class="nav-link">Civic Resources</a>
+      </nav>
+      <div class="nav-actions" id="nav-actions"></div>
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section">
+      <div class="container">
+        <div class="auth-shell">
+          <div class="auth-aside">
+            <div>
+              <span class="sdg-pill" style="background:rgba(255,255,255,0.14);color:#fff;border-color:rgba(255,255,255,0.28);">
+                <span class="sdg-square">11</span>
+                Citizen Registration
+              </span>
+              <h2>Help keep your city safe, clean &amp; resilient</h2>
+              <p>Register in under a minute to start submitting civic complaints and tracking their resolution across your ward.</p>
+              <div class="auth-perks">
+                <div class="auth-perk">✓ Free citizen account with private dashboard filter</div>
+                <div class="auth-perk">✓ Category-matched municipal helplines &amp; tips</div>
+                <div class="auth-perk">✓ Contribute to open neighborhood accountability</div>
+              </div>
+            </div>
+            <div style="font-size:0.8rem;opacity:0.75;">Public signups are assigned the Citizen role for security.</div>
+          </div>
+
+          <div class="auth-form-panel">
+            <h1>Create your account</h1>
+            <p class="auth-form-subtitle">Already have an account? <a href="/login" style="color:var(--primary);font-weight:700;">Sign in here</a></p>
+
+            <div class="alert alert-error" id="auth-alert" role="alert"></div>
+
+            <form id="register-form" novalidate>
+              <div class="form-group">
+                <label for="reg-name">Full name <span class="required">*</span></label>
+                <input type="text" id="reg-name" class="form-control" placeholder="e.g., Rohan Deshmukh" required autocomplete="name" />
+                <div class="form-error" id="err-name"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-email">Email address <span class="required">*</span></label>
+                <input type="email" id="reg-email" class="form-control" placeholder="you@example.com" required autocomplete="email" />
+                <div class="form-error" id="err-email"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="reg-neighborhood">Ward / Neighborhood</label>
+                <input type="text" id="reg-neighborhood" class="form-control" placeholder="e.g., Ward 12 – Indiranagar" />
+                <div class="form-hint">Optional — helps municipal teams identify your local zone.</div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="reg-password">Password <span class="required">*</span></label>
+                  <input type="password" id="reg-password" class="form-control" placeholder="Min. 6 characters" required autocomplete="new-password" />
+                  <div class="form-error" id="err-password"></div>
+                </div>
+
+                <div class="form-group">
+                  <label for="reg-confirm">Confirm password <span class="required">*</span></label>
+                  <input type="password" id="reg-confirm" class="form-control" placeholder="Re-enter password" required autocomplete="new-password" />
+                  <div class="form-error" id="err-confirm"></div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="register-submit">Create Citizen Account</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>CivicFix</strong> · Lenovo LEAP Capstone Project · UN SDG 11</div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/resources">Civic Resources</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
+

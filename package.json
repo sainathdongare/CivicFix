@@ -1,0 +1,31 @@
+{
+  "name": "civicfix-capstone",
+  "version": "1.0.0",
+  "description": "CivicFix — Community Complaint Submission & Tracking Portal (Lenovo LEAP Capstone Project aligned with UN SDG 11)",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "keywords": [
+    "sdg11",
+    "civic-tech",
+    "smart-city",
+    "capstone",
+    "express",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
+
